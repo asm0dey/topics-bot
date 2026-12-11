@@ -1,4 +1,4 @@
-FROM gradle:jdk21-alpine@sha256:923dc6af89d16660e924c1f8de79596239c620e06945f05e3d97cb740b2dbef5 AS builder
+FROM gradle:jdk21-alpine@sha256:0fc337f6b63a01c3f3dc26b7b4cf8d540578e28d07b157d1aee7e0cfb9c8ac1f AS builder
 
 COPY . /project
 
